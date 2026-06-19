@@ -1,5 +1,16 @@
 # Fine-Tuning Qwen2.5 for Cybersecurity Prompt Classification 🛡️
 
+[![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![PyTorch](https://img.shields.io/badge/PyTorch-2.6+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
+[![Transformers](https://img.shields.io/badge/Transformers-5.12+-F9A825?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/docs/transformers/index)
+[![PEFT](https://img.shields.io/badge/PEFT-0.19+-F9A825?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/docs/peft/index)
+[![BitsAndBytes](https://img.shields.io/badge/BitsAndBytes-0.49+-8A2BE2?style=for-the-badge&logo=nvidia&logoColor=white)](https://github.com/TimDettmers/bitsandbytes)
+[![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org)
+
+[![Hugging Face](https://img.shields.io/badge/🤗_Hub-Model_Page-FFD21E?style=for-the-badge)](https://huggingface.co/ErfanSadeghiii/peft-cysec-qwen2.5)
+[![Dataset](https://img.shields.io/badge/📊_Dataset-CySecBench-2EA043?style=for-the-badge)](https://github.com/cysecbench/dataset)
+[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+
 This repository contains the code and resources for fine-tuning the **Qwen2.5-7B-Instruct** model on the **CySecBench** dataset to classify cybersecurity-related prompts into one of ten attack categories.
 
 ## 📚 Table of Contents
