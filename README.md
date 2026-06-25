@@ -232,15 +232,10 @@ finetune-cysec-qwen2.5/
 
 ---
 
-## 🙏 Acknowledgments
-
-- **CySecBench Team** for providing the comprehensive cybersecurity dataset
-- **Qwen Team** for the excellent base model
-- **Hugging Face** for the transformers and PEFT libraries
 
 ### Citation
 
-If you use this work, please cite the original CySecBench paper:
+ the original CySecBench paper:
 
 ```bibtex
 @article{CySecBench2024,
