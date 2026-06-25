@@ -1,4 +1,4 @@
-# Fine-Tuning Qwen2.5 for Cybersecurity Prompt Classification 🛡️
+# 🛡️ Fine-Tuning Qwen2.5 for Cybersecurity Prompt Classification 
 
 [![Python](https://img.shields.io/badge/Python-3.12+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.6+-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)](https://pytorch.org)
